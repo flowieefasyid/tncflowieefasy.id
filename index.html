@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flowieefasy.id | Professional War Ticketing Service</title>
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            cream: '#FAF3F0',
+                            white: '#FFFFFF',
+                            softPink: '#FCE4EC',
+                            softLilac: '#F3E5F5',
+                            roseGold: '#B76E79',
+                            mutedPink: '#F48FB1',
+                            softPurple: '#CE93D8',
+                            dark: '#2D3748',
+                            text: '#4A5568'
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 25px -5px rgba(183, 110, 121, 0.1), 0 8px 10px -6px rgba(183, 110, 121, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF3F0; /* brand.cream */
+            color: #4A5568; /* brand.text */
+        }
+        
+        /* Custom Scrollbar for aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF3F0; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D291BC; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #B76E79; 
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #B76E79, #CE93D8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="antialiased font-sans leading-relaxed selection:bg-brand-softPink selection:text-brand-roseGold">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-card shadow-sm transition-all duration-300" id="navbar">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i class="fa-solid fa-ticket-simple text-brand-roseGold text-2xl"></i>
+                    <span class="font-bold text-xl tracking-tight text-brand-dark">flowieefasy<span class="text-brand-roseGold">.id</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-brand-text hover:text-brand-roseGold font-medium transition-colors">Tentang Kami</a>
+                    <a href="#terms" class="text-brand-text hover:text-brand-roseGold font-medium transition-colors">Syarat & Ketentuan</a>
+                    <a href="#payment" class="text-brand-text hover:text-brand-roseGold font-medium transition-colors">Pembayaran</a>
+                    <a href="#book" class="bg-brand-roseGold hover:bg-[#a35e68] text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">Booking Slot</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-brand-text hover:text-brand-roseGold focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-brand-softPink">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
+                <a href="#about" class="block px-3 py-3 rounded-md text-base font-medium text-brand-text hover:bg-brand-softPink hover:text-brand-roseGold">Tentang Kami</a>
+                <a href="#terms" class="block px-3 py-3 rounded-md text-base font-medium text-brand-text hover:bg-brand-softPink hover:text-brand-roseGold">Syarat & Ketentuan</a>
+                <a href="#payment" class="block px-3 py-3 rounded-md text-base font-medium text-brand-text hover:bg-brand-softPink hover:text-brand-roseGold">Pembayaran</a>
+                <a href="#book" class="block px-3 py-3 mt-2 text-center rounded-full text-base font-medium bg-brand-roseGold text-white hover:bg-[#a35e68]">Booking Slot Sekarang</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <!-- Background Decorations -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+            <div class="absolute -top-20 -left-20 w-72 h-72 bg-brand-softPink rounded-full mix-blend-multiply filter blur-3xl opacity-70"></div>
+            <div class="absolute top-40 -right-20 w-80 h-80 bg-brand-softLilac rounded-full mix-blend-multiply filter blur-3xl opacity-70"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-white border border-brand-softPink text-brand-roseGold text-sm font-semibold tracking-wide mb-4 shadow-sm">
+                <i class="fa-solid fa-star text-yellow-400 mr-1"></i> Trusted Ticketing Service
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-brand-dark mb-6 leading-tight">
+                Amankan Tiket Impianmu<br class="hidden md:block"> Bersama <span class="gradient-text">flowieefasy.id</span>
+            </h1>
+            <p class="mt-4 text-lg md:text-xl text-brand-text max-w-2xl mx-auto mb-10">
+                Jasa war tiket konser, fanmeeting, dan event terpercaya. Profesional, aman, dan transparan. Biarkan tim kami berjuang untuk seat terbaikmu!
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#book" class="bg-brand-roseGold hover:bg-[#a35e68] text-white px-8 py-3.5 rounded-full font-medium transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Booking via WhatsApp
+                </a>
+                <a href="#terms" class="bg-white hover:bg-brand-softPink text-brand-roseGold border-2 border-brand-softPink px-8 py-3.5 rounded-full font-medium transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-book-open"></i> Baca Ketentuan
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section (About) -->
+    <section id="about" class="py-16 bg-white relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6 rounded-2xl bg-brand-cream hover:shadow-soft transition-shadow duration-300 border border-transparent hover:border-brand-softPink">
+                    <div class="w-14 h-14 mx-auto bg-brand-softPink rounded-full flex items-center justify-center mb-4 text-brand-roseGold text-2xl">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-brand-dark mb-2">Terpercaya & Aman</h3>
+                    <p class="text-sm text-brand-text">Flowieefasy.id hadir sejak 2024 sebagai jasa war ticketing yang membantu para pencinta konser mendapatkan tiket impian mereka dengan proses yang lebih tenang dan terarah. Data dan privasi Anda kami jaga dengan ketat. Kami berdedikasi tinggi memberikan rasa aman kepada setiap klien.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-cream hover:shadow-soft transition-shadow duration-300 border border-transparent hover:border-brand-softPink">
+                    <div class="w-14 h-14 mx-auto bg-brand-softLilac rounded-full flex items-center justify-center mb-4 text-brand-softPurple text-2xl">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-brand-dark mb-2">Multi-Device Strategy</h3>
+                    <p class="text-sm text-brand-text">Tim kami bersiap dengan koneksi cepat dan multi-device untuk memperbesar peluang memenangkan war tiket Anda.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-brand-cream hover:shadow-soft transition-shadow duration-300 border border-transparent hover:border-brand-softPink">
+                    <div class="w-14 h-14 mx-auto bg-red-50 rounded-full flex items-center justify-center mb-4 text-brand-mutedPink text-2xl">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-brand-dark mb-2">Transparan & Jelas</h3>
+                    <p class="text-sm text-brand-text">Sistem fee, DP, dan refund yang jelas sejak awal. Tidak ada biaya tersembunyi. DP kembali 100% jika gagal (S&K berlaku).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terms and Conditions -->
+    <section id="terms" class="py-20 relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brand-dark mb-4">Terms & Conditions</h2>
+                <div class="w-24 h-1 bg-brand-roseGold mx-auto rounded-full mb-6"></div>
+                <div class="bg-brand-softPink border border-brand-mutedPink rounded-xl p-5 text-left inline-block">
+                    <p class="text-brand-dark font-medium flex items-start gap-3">
+                        <i class="fa-solid fa-circle-exclamation text-brand-roseGold mt-1"></i>
+                        <span>Harap membaca seluruh ketentuan dengan seksama sebelum melakukan booking slot. Dengan mendaftar, Anda dianggap menyetujui S&K ini.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Point 1 -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-brand-cream hover:shadow-soft transition-all">
+                    <h3 class="text-xl font-semibold text-brand-dark mb-4 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-brand-softPink text-brand-roseGold flex items-center justify-center text-sm">1</span>
+                        Data Pembelian
+                    </h3>
+                    <div class="text-brand-text space-y-3 pl-11">
+                        <p>Proses pembelian tiket dapat menggunakan:</p>
+                        <ul class="list-disc pl-5 space-y-1">
+                            <li>Data pribadi customer, atau</li>
+                            <li>Data tim flowieefasy.id untuk membantu mempercepat proses war dan meningkatkan peluang secured ticket.</li>
+                        </ul>
+                        <div class="bg-yellow-50 p-3 rounded-lg border border-yellow-100 text-sm mt-2">
+                            <i class="fa-solid fa-info-circle text-yellow-500 mr-2"></i> Penggunaan data tim serta layanan penukaran tiket fisik hanya tersedia untuk konser <strong>wilayah Jabodetabek</strong>.
+                        </div>
+                        <p class="text-sm font-medium text-red-400 mt-2">Customer wajib memastikan seluruh data yang diberikan valid dan aktif. Kesalahan data di luar tanggung jawab tim.</p>
+                    </div>
+                </div>
+
+                <!-- Point 2 & 3 Combined for flow -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-brand-cream hover:shadow-soft transition-all" id="payment">
+                    <h3 class="text-xl font-semibold text-brand-dark mb-4 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-brand-softLilac text-brand-softPurple flex items-center justify-center text-sm">2</span>
+                        Sistem & Metode Pembayaran
+                    </h3>
+                    <div class="text-brand-text space-y-6 pl-11">
+                        <div>
+                            <h4 class="font-medium text-brand-dark mb-2">Sistem Pembayaran Tiket (Pilih salah satu):</h4>
+                            <ul class="space-y-3">
+                                <li class="bg-brand-cream p-4 rounded-lg">
+                                    <strong class="text-brand-dark block mb-1"><i class="fa-regular fa-user mr-2"></i>Self Payment</strong>
+                                    Customer melakukan pembayaran langsung ke website resmi ticketing menggunakan metode pembayaran pribadi (VA / e-wallet / kartu).
+                                </li>
+                                <li class="bg-brand-cream p-4 rounded-lg">
+                                    <strong class="text-brand-dark block mb-1"><i class="fa-solid fa-users mr-2"></i>Full Payment via Tim</strong>
+                                    Bagi customer yang tidak dapat standby saat war, pembayaran tiket dititipkan kepada tim dengan syarat <strong>sudah melakukan pelunasan harga tiket sebelumnya</strong>.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-medium text-brand-dark mb-3">Rekening Resmi flowieefasy.id:</h4>
+                            <p class="text-sm mb-3">Pembayaran DP maupun pelunasan hanya dilakukan melalui:</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div class="border border-brand-softPink p-3 rounded-lg flex items-center gap-3">
+                                    <div class="w-10 h-10 bg-blue-50 rounded-full flex items-center justify-center text-blue-600"><i class="fa-solid fa-building-columns"></i></div>
+                                    <div>
+                                        <p class="text-xs text-gray-500 uppercase">Bank Mandiri</p>
+                                        <p class="font-semibold text-brand-dark text-sm">1660005587001</p>
+                                        <p class="text-xs">a.n LUTFIAH SALWA ASSYAF</p>
+                                    </div>
+                                </div>
+                                <div class="border border-brand-softPink p-3 rounded-lg flex items-center gap-3">
+                                    <div class="w-10 h-10 bg-orange-50 rounded-full flex items-center justify-center text-orange-500"><i class="fa-solid fa-building-columns"></i></div>
+                                    <div>
+                                        <p class="text-xs text-gray-500 uppercase">Seabank</p>
+                                        <p class="font-semibold text-brand-dark text-sm">901569422715</p>
+                                        <p class="text-xs">a.n Nasywa Kirani</p>
+                                    </div>
+                                </div>
+                                <div class="border border-brand-softPink p-3 rounded-lg flex items-center gap-3 sm:col-span-2">
+                                    <div class="w-10 h-10 bg-green-50 rounded-full flex items-center justify-center text-green-600"><i class="fa-solid fa-qrcode"></i></div>
+                                    <div>
+                                        <p class="text-xs text-gray-500 uppercase">QRIS</p>
+                                        <p class="font-semibold text-brand-dark text-sm">Jasa War Tiket @flowieefasy.id</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-sm text-red-400 mt-3 font-medium italic">* flowieefasy.id tidak menyediakan sistem talangan atau cicilan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 4 & 5 -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-brand-cream hover:shadow-soft transition-all">
+                    <h3 class="text-xl font-semibold text-brand-dark mb-4 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-brand-softPink text-brand-roseGold flex items-center justify-center text-sm">3</span>
+                        Booking Slot, DP, & Batas Pemesanan
+                    </h3>
+                    <div class="text-brand-text space-y-4 pl-11">
+                        <div class="flex items-center justify-between bg-brand-softPink p-4 rounded-lg">
+                            <div>
+                                <h4 class="font-bold text-brand-roseGold">DP Booking Slot</h4>
+                                <p class="text-sm">Wajib dibayarkan untuk mengamankan slot war</p>
+                            </div>
+                            <div class="text-xl font-bold text-brand-dark">Rp20.000 <span class="text-sm font-normal text-brand-text">/ tiket</span></div>
+                        </div>
+                        <ul class="list-disc pl-5 space-y-2 text-sm">
+                            <li>Pembayaran DP dilakukan langsung melalui form pendaftaran.</li>
+                            <li>Setelah pembayaran, customer <strong>wajib konfirmasi ke WhatsApp</strong> untuk verifikasi dan di-invite ke grup war.</li>
+                            <li>DP akan dikembalikan 100% apabila tiket tidak berhasil diperoleh karena sold out resmi dari promotor.</li>
+                            <li>Maksimal pemesanan <strong>2–4 tiket</strong> (menyesuaikan kebijakan event/promotor). Pada event tertentu dapat dibatasi maksimal 3 tiket.</li>
+                            <li>Semua tiket dalam satu booking harus berada di section/kategori yang sama.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Point 6 -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-brand-cream hover:shadow-soft transition-all">
+                    <h3 class="text-xl font-semibold text-brand-dark mb-4 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-brand-softLilac text-brand-softPurple flex items-center justify-center text-sm">4</span>
+                        Fee Pelunasan Jasa
+                    </h3>
+                    <div class="text-brand-text space-y-4 pl-11">
+                        <p>Fee pelunasan dibayarkan <strong class="text-brand-roseGold">setelah tiket berhasil secured.</strong> Fee ini merupakan bentuk apresiasi atas waktu standby tim, strategi multi-device, tenaga dan koordinasi saat proses war berlangsung.</p>
+                        
+                        <p class="text-sm bg-red-50 p-3 rounded border border-red-100 text-red-800">
+                            Apabila terjadi kelalaian dari pihak customer saat proses pembayaran (tidak aktif / tidak menyelesaikan transaksi tepat waktu), maka DP <strong>HANGUS</strong> karena tim telah menjalankan proses war sesuai permintaan dan berhasil mengamankan tiket.
+                        </p>
+
+                        <div class="mt-4 border border-brand-cream rounded-xl overflow-hidden">
+                            <div class="bg-brand-cream px-4 py-2 font-semibold text-brand-dark text-sm border-b border-brand-cream">
+                                Ketentuan Jika Customer Mendapat Tiket Sendiri
+                            </div>
+                            <div class="p-4 text-sm space-y-3 bg-white">
+                                <div class="flex gap-3">
+                                    <i class="fa-solid fa-check text-green-500 mt-1"></i>
+                                    <p>Jika customer berhasil secured terlebih dahulu dan tim belum mendapatkan tiket &rarr; <strong>Tidak perlu pelunasan, DP refund 100%.</strong></p>
+                                </div>
+                                <div class="flex gap-3">
+                                    <i class="fa-solid fa-check-double text-blue-500 mt-1"></i>
+                                    <p>Jika tim dan customer sama-sama berhasil mendapatkan tiket &rarr; <strong>Tidak perlu pelunasan, namun DP tetap hangus.</strong></p>
+                                </div>
+                                <div class="flex gap-3">
+                                    <i class="fa-solid fa-xmark text-red-500 mt-1"></i>
+                                    <p>DP dikembalikan apabila tiket resmi dinyatakan sold out oleh promotor dan tim tidak berhasil mendapatkan tiket.  <strong>Jika customer tidak ada kabar saat payment maka → Tiket dilepas, DP hangus.</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 7 & 8 -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-brand-cream hover:shadow-soft transition-all">
+                    <h3 class="text-xl font-semibold text-brand-dark mb-4 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-brand-softPink text-brand-roseGold flex items-center justify-center text-sm">5</span>
+                        Kebijakan Pembatalan & Refund
+                    </h3>
+                    <div class="text-brand-text space-y-5 pl-11">
+                        <div>
+                            <h4 class="font-medium text-brand-dark mb-2">Pembatalan oleh Customer:</h4>
+                            <ul class="space-y-2 text-sm">
+                                <li class="flex items-center gap-2"><i class="fa-regular fa-calendar-check text-green-500"></i> Pembatalan H-3 sebelum hari war &rarr; <strong>DP refund 100%.</strong></li>
+                                <li class="flex items-center gap-2"><i class="fa-regular fa-calendar-times text-red-500"></i> H-1 sebelum war &rarr; <strong>DP hangus.</strong></li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-ban text-red-500"></i> <strong>Tidak menerima pembatalan</strong> saat proses ticketing sedang berlangsung.</li>
+                            </ul>
+                        </div>
+                        <div class="border-t border-brand-softPink pt-4">
+                            <h4 class="font-medium text-brand-dark mb-2">Refund Policy (Jika Gagal Secured):</h4>
+                            <p class="text-sm mb-2">Jika tim tidak berhasil mendapatkan tiket hingga status resmi <em>sold out</em> oleh promotor:</p>
+                            <ul class="list-disc pl-5 space-y-1 text-sm">
+                                <li>Seluruh dana (DP) akan dikembalikan 100%.</li>
+                                <li>Tanpa potongan apapun (kecuali biaya admin transfer bank beda rekening jika ada).</li>
+                                <li>Proses refund maksimal 1x24 jam setelah konfirmasi gagal secured.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-orange-50 p-3 rounded text-sm text-orange-800 border border-orange-200">
+                            <strong>PENTING:</strong> Apabila event atau konser dibatalkan oleh pihak promotor di kemudian hari, maka <strong>FEE JASA TIDAK DAPAT DIKEMBALIKAN</strong> karena jasa war telah selesai dijalankan sesuai permintaan.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Point 9, 10, 11 -->
+                <div class="bg-white rounded-2xl p-6 md:p-8 shadow-sm border border-brand-cream hover:shadow-soft transition-all">
+                    <h3 class="text-xl font-semibold text-brand-dark mb-4 flex items-center gap-3">
+                        <span class="w-8 h-8 rounded-full bg-brand-softLilac text-brand-softPurple flex items-center justify-center text-sm">6</span>
+                        Lain-lain (Jaminan, Penukaran, Perubahan)
+                    </h3>
+                    <div class="text-brand-text space-y-5 pl-11">
+                        
+                        <div>
+                            <h4 class="font-medium text-brand-dark flex items-center gap-2 mb-1"><i class="fa-solid fa-scale-unbalanced text-brand-mutedPink"></i> Tidak Ada Jaminan 100%</h4>
+                            <p class="text-sm">flowieefasy.id tidak menjamin keberhasilan 100% mendapatkan tiket karena proses war sangat bergantung pada traffic sistem dan kebijakan platform ticketing. 
+                            
+                            Namun, tim akan berusaha semaksimal mungkin hingga penjualan resmi dinyatakan sold out.</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-medium text-brand-dark flex items-center gap-2 mb-1"><i class="fa-solid fa-ticket text-brand-mutedPink"></i> Penukaran Tiket Fisik (Khusus Jabodetabek)</h4>
+                            <p class="text-sm mb-2">Jika menggunakan data tim, penukaran tiket fisik akan di-handle oleh tim hingga tiket berada di tangan customer. Anda tidak perlu antre panjang! Semua akan diurus oleh tim.</p>
+                            <div class="inline-block bg-brand-softPink text-brand-roseGold text-xs font-bold px-3 py-1 rounded-full mb-2">Biaya Tambahan: Rp50.000 / tiket</div>
+                            <ul class="list-disc pl-5 text-sm">
+                                <li>Pengambilan langsung di venue (by appointment), atau</li>
+                                <li>Di lokasi penukaran tiket pada hari H penukaran tiket.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h4 class="font-medium text-brand-dark flex items-center gap-2 mb-1"><i class="fa-solid fa-map-location-dot text-brand-mutedPink"></i> Perubahan Section</h4>
+                            <p class="text-sm">Pergantian section tiket hanya dapat dilakukan <strong>maksimal H-3</strong> sebelum hari war. Setelah melewati batas tersebut, perubahan tidak dapat dilakukan.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-12 text-center text-sm text-brand-text bg-white p-6 rounded-xl border border-brand-cream shadow-sm">
+                <p>Dengan melakukan booking slot di flowieefasy.id, customer dianggap telah membaca, memahami, dan menyetujui seluruh ketentuan yang berlaku.</p>
+                <p class="mt-2 text-xs text-gray-400">@flowieefasy.id berhak memperbarui Terms & Conditions sewaktu-waktu tanpa pemberitahuan terlebih dahulu.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Booking Section -->
+    <section id="book" class="py-20 bg-brand-softPink relative overflow-hidden">
+        <!-- Decorative blobs -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-white rounded-full mix-blend-overlay opacity-50 -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-48 h-48 bg-brand-softLilac rounded-full mix-blend-multiply opacity-50 translate-y-1/2 -translate-x-1/4"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Siap Mengamankan Tiketmu?</h2>
+            <p class="text-brand-text mb-8 text-lg">Jangan biarkan tiket impianmu jatuh ke tangan orang lain. Booking slot sekarang dan serahkan urusan war pada tim profesional kami.</p>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-lg max-w-2xl mx-auto border border-brand-cream">
+                <h3 class="text-xl font-semibold mb-6 text-brand-dark">Cara Booking Slot</h3>
+                <ol class="text-left space-y-4 mb-8">
+                    <li class="flex gap-4">
+                        <div class="w-8 h-8 shrink-0 bg-brand-cream rounded-full flex items-center justify-center text-brand-roseGold font-bold">1</div>
+                        <div>
+                            <p class="font-medium text-brand-dark">Siapkan Data</p>
+                            <p class="text-sm text-brand-text">Tentukan event, kategori/section tiket, dan siapkan identitas.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="w-8 h-8 shrink-0 bg-brand-cream rounded-full flex items-center justify-center text-brand-roseGold font-bold">2</div>
+                        <div>
+                            <p class="font-medium text-brand-dark">Transfer DP</p>
+                            <p class="text-sm text-brand-text">Lakukan pembayaran DP (Rp20.000/tiket) ke rekening resmi kami.</p>
+                        </div>
+                    </li>
+                    <li class="flex gap-4">
+                        <div class="w-8 h-8 shrink-0 bg-brand-cream rounded-full flex items-center justify-center text-brand-roseGold font-bold">3</div>
+                        <div>
+                            <p class="font-medium text-brand-dark">Konfirmasi WhatsApp</p>
+                            <p class="text-sm text-brand-text">Kirim bukti transfer ke WhatsApp admin untuk di-invite ke grup war.</p>
+                        </div>
+                    </li>
+                </ol>
+                
+                <!-- Ganti nomor HP di bawah ini dengan nomor WA yang sesungguhnya -->
+                <a href="https://wa.me/6285925384266?text=Halo%20Admin%20flowieefasy.id,%20saya%20ingin%20booking%20slot%20jasa%20war%20tiket." target="_blank" class="block w-full bg-brand-roseGold hover:bg-[#a35e68] text-white py-4 rounded-xl font-bold text-lg transition-all shadow-md hover:shadow-lg transform hover:-translate-y-1">
+                    <i class="fa-brands fa-whatsapp mr-2 text-xl"></i> Hubungi Admin di WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white py-12 border-t-4 border-brand-roseGold">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-ticket-simple text-brand-roseGold text-2xl"></i>
+                        <span class="font-bold text-xl tracking-tight">flowieefasy<span class="text-brand-roseGold">.id</span></span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        Layanan jasa war tiket profesional, terpercaya, dan amanah. Membantu mewujudkan mimpimu bertemu idola tanpa pusing memikirkan war tiket.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4 text-brand-softPink">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#about" class="hover:text-brand-roseGold transition-colors">Tentang Kami</a></li>
+                        <li><a href="#terms" class="hover:text-brand-roseGold transition-colors">Terms & Conditions</a></li>
+                        <li><a href="#payment" class="hover:text-brand-roseGold transition-colors">Info Pembayaran</a></li>
+                        <li><a href="#book" class="hover:text-brand-roseGold transition-colors">Booking Slot</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold text-lg mb-4 text-brand-softPink">Hubungi Kami</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <!-- Ganti dengan link IG asli -->
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-instagram text-xl text-brand-mutedPink"></i>
+                            <a href="https://instagram.com/flowieefasy.id" target="_blank" class="hover:text-white transition-colors">@flowieefasy.id</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-xl text-green-400"></i>
+                            <span>Admin / WhatsApp Only</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-regular fa-envelope text-xl text-blue-300"></i>
+                            <span>byflowieefasy@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-500 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p>&copy; 2024 flowieefasy.id. All rights reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart text-brand-roseGold mx-1"></i> for All Concert</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button (WhatsApp) -->
+    <a href="https://wa.me/6285921897024?text=Halo%20Admin%20flowieefasy.id,%20saya%20ingin%20tanya%20tentang%20jasa%20war%20tiket." target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-green-600 hover:scale-110 transition-all z-50 animate-bounce hover:animate-none">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript for Mobile Menu & Navbar Scroll Effect -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on click link
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar blur effect on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-md');
+                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+            } else {
+                navbar.classList.remove('shadow-md');
+                navbar.style.background = 'rgba(255, 255, 255, 0.85)';
+            }
+        });
+    </script>
+</body>
+</html>
